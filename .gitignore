@@ -1,0 +1,8 @@
+node_modules/
+.rec-raw/
+.rec-dl/
+.rec-video.mp4
+.rec-music.m4a
+*.mp4
+*.m4a
+config.json

@@ -1,0 +1,8 @@
+{
+  "x": {
+    "appKey": "YOUR_X_APP_KEY",
+    "appSecret": "YOUR_X_APP_SECRET",
+    "accessToken": "YOUR_X_ACCESS_TOKEN",
+    "accessSecret": "YOUR_X_ACCESS_SECRET"
+  }
+}
